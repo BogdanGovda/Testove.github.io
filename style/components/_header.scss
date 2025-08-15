@@ -1,0 +1,117 @@
+.header{
+    height: 80px;
+    background: rgba(15, 15, 15, 1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 405px;
+    @include big-desktop{
+        padding: 0 200px;
+    }
+    @include desktop{
+        padding: 0 50px;
+    }
+    @include tablet{
+        padding: 0 10px;
+    }
+    @include phone{
+        flex-direction:  column;
+    }
+    &__logo{
+        @include phone{
+            margin-top: 5px;
+        }
+    }
+    &__nav{
+        display: flex;
+        align-items:center;
+        @include phone{
+        display: none;
+        flex-direction: column;
+
+        }
+        a{
+            color: var(--gray, rgba(150, 150, 150, 1));
+            font-family: PT Sans;
+            font-size: 14px;
+            text-decoration: none;
+            text-align: center;
+            &:hover{
+                color: rgba(255, 255, 255, 1);
+                background: rgba(31, 31, 31, 1);
+                cursor: pointer;
+            }
+        }
+        
+    }
+    &__nav-item{
+        padding: 30px 20px;
+        @include tablet{
+            padding: 30px 15px;
+        }
+    }
+    &__nav-basket{
+        margin-right: 40px;
+        @include desktop{
+            margin-right: 20px;
+        }
+    }
+    &__nav-search, &__nav-basket{
+        &:hover{
+            cursor: pointer;
+        }
+    }
+    &__nav-close{
+        display: none;
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    &__burger{
+        position: absolute;
+        top: 30px;
+        right: 20px;
+        display: none;
+        @include phone{
+            display: block;
+        }
+    }
+}
+.nav-active{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 80px 0 0 0;
+    z-index: 8;
+    .header__nav{
+        display: flex;
+        width: 100%;
+        background: rgba(15, 15, 15, 1);
+
+    }
+    .header__nav-basket, .header__nav-search , .header__nav-close {
+        padding: 20px;
+    }
+    .header__nav-close{
+        display: block;
+        
+    }
+    .header__burger{
+        display: none;
+    }
+    
+}
+.overlay{
+    z-index: 5;
+     display: none;
+     position: fixed;
+    width: 100%;
+    height: 100%;
+
+     background: rgba(128, 128, 128, 0.5);
+     top: 497px;
+}
+.overlay-active{
+    display: block;
+}

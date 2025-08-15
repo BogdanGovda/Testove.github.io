@@ -1,0 +1,45 @@
+@import './variables';
+@import './components/topbar';
+@import './components/header';
+@import './components/about';
+@import './components/cataloge';
+@import './components/colection';
+@import './components/receipts';
+@import './components/information';
+@import './components/partners';
+@import './components/footer';
+@import './components/bottombar';
+
+.title{
+    color: var(--white, rgba(255, 255, 255, 1));
+    font-family: Playfair Display;
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 100%;
+    text-align: center;
+    text-transform: uppercase;
+}
+.line{
+    width: 120px;
+    margin-top: 40px;
+    border: 1px solid var(--white, rgba(255, 255, 255, 1));
+}
+body{
+    margin: 0;
+    font-family: PT Sans;
+
+}
+.btn{
+    background: none;
+    color: var(--white, rgba(255, 255, 255, 1));
+    font-family: PT Sans;
+    font-size: 18px;
+    font-weight: 400;
+    text-transform: uppercase;
+    border: 1px solid var(--white, rgba(255, 255, 255, 1));
+
+      &:hover{
+            cursor: pointer;
+            background: rgba(128, 128, 128, 0.3);
+        }
+}

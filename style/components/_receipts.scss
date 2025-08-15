@@ -1,0 +1,79 @@
+.receipts{
+    background: rgba(0, 0, 0, 1);
+    padding: 120px 405px 150px 405px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    @include desktop{
+    padding: 120px 155px 150px 155px;
+    }
+    @include tablet{
+    padding: 120px 10px 150px 10px;
+    }
+    @include phone{
+    padding: 120px 10px 130px 10px;
+        
+    }
+}
+
+.list{
+    grid-template-columns: repeat(4, 1fr);
+    color: var(--white, rgba(255, 255, 255, 1));
+    font-family: Playfair Display;
+    font-size: 18px;
+    font-weight: 400;
+    margin-top: 50px;
+    display: grid;
+    gap: 50px;
+    @include desktop{
+    grid-template-columns: repeat(3, 1fr);
+    }
+    @include tablet{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    }
+    @include phone{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    }
+    &__item-img{
+            padding: 27px 22px 34px 22px;
+            background: #191B1C;
+            @include phone{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            img{
+                @include phone{
+                    width: 70%;
+                }
+            }
+    }
+    &__item-name{
+        margin-top: 25px;
+    }
+    &__item-price{
+        margin-top: 10px;
+    }
+    &__item-link{
+        position: relative;
+        img{
+            filter: blur(5px);
+        }
+    }
+    &__item-btn{
+        position: absolute;
+        width: 186px;
+        height: 48px;
+        top: 40%;
+        transform: translateY(-40%);
+        left: 50%;
+        transform: translateX(-50%);
+        @include phone{
+            width: 140px;
+            height: 30px;
+            top: 30%;
+        }
+    }
+}

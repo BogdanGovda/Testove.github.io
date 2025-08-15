@@ -1,0 +1,105 @@
+.footer{
+    font-family: PT Sans;
+    background-image: url('../components/img/footer-bg.svg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    padding: 80px 405px 66px 405px;
+    @include big-desktop{
+        padding: 80px 105px 66px 105px;  
+    }
+    @include desktop{
+        padding: 80px 10px 66px 10px;  
+    }
+    @include tablet{
+        flex-direction: column;
+        padding: 80px 100px 66px 100px;     
+    }
+    @include phone{
+        flex-direction: column;
+        padding: 80px 10px 66px 10px;  
+    }
+    &__item{
+        flex: 1;
+        margin-right: 30px;
+        &:nth-child(2){
+            margin-right: 80px;
+        }
+        @include tablet {
+            margin-right: 0;
+            &:nth-child(2){
+                margin-top: 20px;
+                margin-right: 0;
+            }
+            &:nth-child(3){
+                margin-top: 20px;
+            }
+        }
+        @include phone{
+            margin-right: 0;
+            &:nth-child(2){
+                margin-top: 20px;
+                margin-right: 0;
+            }
+            &:nth-child(3){
+                margin-top: 20px;
+            }
+        }
+    }
+    &__item-title{
+        color: var(--white, rgba(255, 255, 255, 1));
+        font-family: Playfair Display;
+        font-size: 24px;
+        font-weight: 400;
+        text-transform: uppercase;
+        margin-bottom: 40px;
+    }
+    &__item-description{
+        color: var(--white, rgba(255, 255, 255, 1));
+        font-size: 14px;
+        font-weight: 400;
+    }
+    &__list{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    &__list-item{
+        text-decoration: none;
+        background: rgba(15, 15, 15, 1);
+        padding: 10px 20px 10px 20px;
+        color: var(--white, rgba(255, 255, 255, 1));
+        font-size: 14px;
+        font-weight: 400;
+    }
+    &__item-submit{
+        margin-top: 25px;
+        display: flex;
+        input{
+            width: 210px;
+            background: rgba(255, 255, 255, 0.4);
+            font-size: 14px;
+            font-weight: 400;
+            padding-left: 15px;
+            border: none;
+            &::placeholder{
+                color:var(--white, rgba(255, 255, 255, 1));
+            }
+        }
+        button{
+            color: var(--white, rgba(255, 255, 255, 1));
+            background: rgba(15, 15, 15, 1);
+            width: 137px;
+            height: 42px;
+            border: none;
+            &:hover{
+                cursor: pointer;
+            background: rgba(15, 15, 15, 0.7);
+            
+                
+            }
+
+        }
+    }
+}

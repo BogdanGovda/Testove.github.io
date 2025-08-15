@@ -1,0 +1,85 @@
+.information{
+    color: var(--white, rgba(255, 255, 255, 1));
+font-family: PT Sans;
+    background: rgba(15, 15, 15, 1);
+    padding: 63px 0 40px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    &__list{
+        margin-top: 27px;
+    }
+    &__item{
+        display: flex;
+        margin-top: 30px;
+        @include tablet{
+            flex-direction: column;
+        }
+        @include phone{
+            flex-direction: column;
+        }
+    }
+    &__item-img{
+        img{
+            @include big-desktop{
+                width: 700px;
+            }
+            @include desktop{
+                width: 500px;
+            }
+            @include tablet{
+                width: 100%;
+            }
+            @include phone{
+                width: 100%;
+            }
+        }
+    }
+    &__item-text{
+        padding: 53px 158px 175px 145px;
+        @include big-desktop{
+        padding: 53px 100px 75px 100px;
+        }
+        @include desktop{
+            padding: 10px 10px 10px 10px;
+        }
+        @include tablet{
+            padding: 15px 30px 10px 30px;
+        }
+        @include phone{
+            padding: 15px 10px 10px 10px;
+        }
+    }
+    &__item-title{
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 100%;
+        text-transform: uppercase;
+    }
+    &__item-description{
+        margin-top: 15px;
+        font-size: 14px;
+        font-weight: 400;
+    }
+    &__item-nav{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 40px;
+    }
+    &__item-btn{
+        width: 129px;
+        height: 47px;
+        font-size: 18px;
+        font-weight: 400;
+
+    }
+    &__item-tags{
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 100%;
+        @include phone{
+            font-size: 11px;
+        }
+    }
+}

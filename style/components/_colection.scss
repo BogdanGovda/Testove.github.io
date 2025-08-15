@@ -1,0 +1,52 @@
+.colection{
+    display: flex;
+    @include phone{
+        flex-direction: column;
+    }
+    &__img{
+        height: 600px;
+        width: 50%;
+        background-image: url('../components/img/colection2018-bg.svg');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        @include phone {
+            width: 100%;
+            height: 400px;
+        }
+    }
+    &__info{
+        box-sizing:border-box;
+        width: 50%;
+        padding: 100px 207px 0 115px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background: rgba(0, 0, 0, 1);
+        color: var(--white, rgba(255, 255, 255, 1));
+        font-family: Playfair Display;
+        @include desktop{
+            padding: 70px 27px 0 15px
+        }
+         @include phone {
+            width: 100%;
+            padding-bottom: 20px;
+        }
+        
+    }
+    &__info-description{
+        margin-top: 40px;
+        text-align: center;
+        font-family: PT Sans;
+        font-size: 14px;
+        font-weight: 400;
+    }
+    &__info-btn{
+        margin-top: 64px;
+        width: 298px;
+        height: 47px;
+        
+
+       
+    }
+}

@@ -1,0 +1,85 @@
+.cataloge{
+    display: flex;
+    font-family: Playfair Display;
+
+    @include desktop{
+        flex-direction: column;
+    }
+    &__season{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 93px;
+        box-sizing: border-box;
+        height: 730px;
+        width: 60%;
+        background: #000000;
+        color: var(--white, rgba(255, 255, 255, 1));
+        @include desktop{
+            width: 100%;
+        }
+        @include phone{
+            height: 100%;
+            padding-bottom: 20px;
+        }
+        .list{
+            grid-template-columns: repeat(3, 1fr);
+            &__item-img{
+                img{
+                     @include phone{
+                    width: 100%;
+                }
+                }
+            }
+            @include big-desktop{
+                gap: 15px;
+            }
+            @include phone{
+                grid-template-columns: repeat(1, 1fr);
+
+            }
+            &__item-img{
+                 @include tablet{
+                        padding: 20px 6px 30px 10px;
+                 }
+              
+            }
+
+        }
+        
+    }
+ 
+    &__new{
+        height: 730px;
+        box-sizing: border-box;
+        width: 40%;
+        background-image: url('../components/img/newColection-bg.svg');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        padding: 484px 252px 0 252px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        @include big-desktop{
+        padding: 484px 152px 0 152px;
+            
+        }
+         @include desktop{
+        width: 100%;
+        padding: 384px 152px 0 152px;
+        }
+        @include phone{
+            height: 400px;
+        padding: 184px 152px 0 152px;
+
+        }
+    }
+    &__new-btn{
+        margin-top: 40px;
+        width: 138px;
+        height: 47px;
+     
+    }
+}
+

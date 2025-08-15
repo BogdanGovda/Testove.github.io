@@ -1,0 +1,62 @@
+.topbar{
+    
+    padding: 0 405px;
+    
+    @include big-desktop{
+        padding: 0 200px;
+    }
+    @include desktop{
+        padding: 0 50px;
+    }
+    @include tablet{
+        padding: 0 10px;
+    }
+    @include phone{
+        display: none;
+    }
+    height: 44px;
+    background: rgba(0, 0, 0, 1);
+    color: var(--gray, rgba(150, 150, 150, 1));
+    font-size: 12px;
+font-weight: 400;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    &__info{
+        display: flex;
+    align-items: center;
+    span{
+        margin: 0 10px;
+    }
+
+    }
+    &__info-phone{
+        display: flex;
+        align-items: center;
+       img{
+        margin-right: 15px;
+       }
+    }
+    &__info-day, &__info-time{
+        padding-left: 10px;
+    }
+    &__info-phone, &__info-day{
+         padding-right: 10px;
+        border-right: 2px solid rgba(150, 150, 150, 0.5);
+    }
+
+    &__auth{
+        display: flex;  
+    }
+    &__auth-login::after {
+    content: "/";
+    margin: 0 3px;
+    color: rgba(150, 150, 150, 0.5);
+    }
+    &__auth-login, &__auth-register{
+        &:hover{
+            color: white;
+            cursor: pointer;
+        }
+    }
+}

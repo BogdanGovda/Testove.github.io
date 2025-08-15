@@ -1,0 +1,25 @@
+.bottombar{
+    background: rgba(15, 15, 15, 1);
+    display: flex;
+    justify-content: space-between;
+    padding: 17px 405px;
+    color: var(--light-gray, rgba(208, 208, 208, 1));
+    font-family: PT Sans;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 100%;
+    @include big-desktop{
+        padding: 17px 205px;
+    }
+    @include tablet{
+        padding: 17px 40px;
+    }
+    @include phone{
+        padding: 17px 5px;
+    }
+    &__link{
+        a{
+            color: var(--light-gray, rgba(208, 208, 208, 1));
+        }
+    }
+}
